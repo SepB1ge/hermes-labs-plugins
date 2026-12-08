@@ -1,0 +1,19 @@
+github-copilot/tests/test_copilot_relay_aware_catalog.py
+  s_0ee925e55586e3::t_b8778ab21a1dec 14,18-24,26,29-31,43,55-61,63,65-68,74-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2ed8c8b8bfce18dbc1b46a5232746b7a8b24010d",
+  "prompts": {},
+  "sessions": {
+    "s_0ee925e55586e3": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-5c2bd8de7586f3ab8a330df4596d671771f71b3360e783158b5b722bd12ac897",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
