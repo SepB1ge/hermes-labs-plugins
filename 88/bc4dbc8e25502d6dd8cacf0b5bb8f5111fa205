@@ -1,0 +1,31 @@
+github-copilot/copilot/catalog.py
+  s_0ee925e55586e3::t_4df934c76bc307 248
+  s_0ee925e55586e3::t_5cbb82f0d193ff 251,256,260-263
+  s_6dd16d920fc166::t_5b3ffa68c9ea43 10,224-225,244-247,249-250,252-255,257-259,264-265,426-433,435-436
+github-copilot/tests/test_copilot_relay_aware_catalog.py
+  s_0ee925e55586e3::t_93da58e01adfda 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88bc4dbc8e25502d6dd8cacf0b5bb8f5111fa205",
+  "prompts": {},
+  "sessions": {
+    "s_0ee925e55586e3": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-5c2bd8de7586f3ab8a330df4596d671771f71b3360e783158b5b722bd12ac897",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    },
+    "s_6dd16d920fc166": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-969946a4d779f3e1d6b623791e01a3bea449c2d220e73c6aef02694041933c14",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
